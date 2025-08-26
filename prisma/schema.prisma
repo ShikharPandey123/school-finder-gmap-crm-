@@ -1,0 +1,49 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum LeadStatus {
+  COLD
+  WARM
+  HOT
+}
+
+enum MeetingStatus {
+  DONE
+  NO_SHOW
+  RESCHEDULED
+}
+
+model School {
+  id             String      @id @default(cuid())
+  name           String
+  address        String
+  city           String
+  lat            Float
+  lng            Float
+  principalName  String
+  principalPhone String
+  leadStatus     LeadStatus  @default(COLD)
+  lastPurchaseAt DateTime?
+  totalOrders    Int          @default(0)
+  notes          String?      
+
+  visits         Visit[]
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+}
+
+model Visit {
+  id            String         @id @default(cuid())
+  schoolId      String
+  school        School         @relation(fields: [schoolId], references: [id])
+  status        MeetingStatus
+  note          String?
+  rescheduledFor DateTime?
+  createdAt     DateTime        @default(now())
+}

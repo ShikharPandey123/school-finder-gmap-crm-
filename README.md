@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+apis used- places(new) api, directions api , maps js api 
+test origin = 18.5204,73.8567
+test destination = 18.9398,72.8355
 
-## Getting Started
+// 1. Delhi → Agra
+{ origin: { lat: 28.6139, lng: 77.2090 }, destination: { lat: 27.1767, lng: 78.0081 } }
 
-First, run the development server:
+// 2. Mumbai → Pune
+{ origin: { lat: 19.0760, lng: 72.8777 }, destination: { lat: 18.5204, lng: 73.8567 } }
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+// 3. Bangalore → Mysore
+{ origin: { lat: 12.9716, lng: 77.5946 }, destination: { lat: 12.2958, lng: 76.6394 } }
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+// 4. Chennai → Pondicherry
+{ origin: { lat: 13.0827, lng: 80.2707 }, destination: { lat: 11.9416, lng: 79.8083 } }
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+// 5. Hyderabad → Warangal
+{ origin: { lat: 17.3850, lng: 78.4867 }, destination: { lat: 17.9784, lng: 79.5941 } }
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+// 6. Jaipur → Udaipur
+{ origin: { lat: 26.9124, lng: 75.7873 }, destination: { lat: 24.5854, lng: 73.7125 } }
 
-## Learn More
+// 7. Kolkata → Digha
+{ origin: { lat: 22.5726, lng: 88.3639 }, destination: { lat: 21.6278, lng: 87.5079 } }
 
-To learn more about Next.js, take a look at the following resources:
+// 8. Lucknow → Varanasi
+{ origin: { lat: 26.8467, lng: 80.9462 }, destination: { lat: 25.3176, lng: 82.9739 } }
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+// 9. Ahmedabad → Surat
+{ origin: { lat: 23.0225, lng: 72.5714 }, destination: { lat: 21.1702, lng: 72.8311 } }
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+// 10. Chandigarh → Amritsar
+{ origin: { lat: 30.7333, lng: 76.7794 }, destination: { lat: 31.6340, lng: 74.8723 } }
